@@ -37,7 +37,7 @@ design a garddening machine,
 |SI.no|constraints|
 |-----|-----------|
 |1|weight of the machine is less than 5kg|
-|2|dimension 2.5ft*2.5ft*2.5ft|
+|2|dimension 2.5ftX2.5ftX2.5ft|
 |3|cost of the machine should be within Rs-4000|
 |4|used material to made the machine|
 
