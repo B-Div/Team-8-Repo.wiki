@@ -29,7 +29,7 @@ Need of a Gardening Machine
 |3|do you require safty features to beinclude in your machine|
 
 ### Problem definition version1.1:-
-design a garddening machine,
+design a gardening machine,
   which is able to cut the grass in equal sizes, 
   and different designs, it should be a portable and user friendly machine                                                  
 
