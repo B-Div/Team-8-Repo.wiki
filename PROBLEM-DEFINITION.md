@@ -39,7 +39,7 @@ design a garddening machine,
 |1|weight of the machine is less than 5kg|
 |2|dimension 2.5ftX2.5ftX2.5ft|
 |3|cost of the machine should be within Rs-4000|
-|4|used material to made the machine|
+|4|used fiber material to made the machine|
 
 Problem definition version 1.2:-
 design a gardening machine,
