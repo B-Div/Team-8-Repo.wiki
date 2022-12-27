@@ -27,3 +27,15 @@ Need of a Gardening Machine
 |1|machine should be a portable|
 |2|should the machine be user frindly|
 |3|do you require safty features to beinclude in your machine|
+Problem depinition version1.1:-
+design a garddening machine,
+which is able to cut the grass in equal sizes, 
+and different designs, it should be a portable and user friendly machine
+##1.4 Identify constraints
+|SI.no|constraints|
+|-----|-----------|
+|1|weight of the machine is less than 5kg|
+|2|dimension 2.5ft*2.5ft*2.5ft|
+|3|cost of the machine should be within Rs-4000|
+|4|machine should be made up of which material|
+
