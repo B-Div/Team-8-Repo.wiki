@@ -25,8 +25,8 @@ Need of a Gardening Machine
 |SI.No|Objectives|
 |-----|----------|
 |1|Machine should be a portable|
-|2|Should the machine be user frindly|
-|3|Do you require safty features to beinclude in your machine|
+|2|Should the machine be user friendly|
+|3|Do you require safety features to be include in your machine|
 
 ### Problem definition version1.1:-
 Design a gardening machine, 
@@ -43,13 +43,15 @@ which is able to cut the grass in equal sizes,
 
 ### Problem definition version 1.2:-
 Design a gardening machine,
-Which is able to cut the grass in equal sizes and different type of designs and it is portable and it cost within Rs-4000 and it is user frindly machine
+Which is able to cut the grass in equal sizes and different type of designs and it is portable and it cost within Rs-4000 and it is user friendly machine
 ## 1.5 Establish Functions
 |SI.No|Function|
 |-----|--------|
 |1|Collect the plant waste|
 |2|Cutting the grass in equal sizes and designs|
 |3|Spraying pesticides|
-|4|Monitoring the battery lavel|
+|4|Monitoring the battery level|
 |5|Spraying the fertilizers with limit|
 
+### Problem definition version 1.3:-
+Design a gardening machine which can cut grass in equal size and different types of designs and it is portable and it cost within 4000Rs and it is user friendly . Machine must not exceed the volume of 5 cube feet , should work for  3 hours continuously . Machine should cut grass in same size and we can august level of cutter and can cut in in different type of designs.
