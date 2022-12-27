@@ -22,15 +22,16 @@ Need of a Gardening Machine
 |3|material to be used|materials used should be light weight|
 |4|battery usage|it should be work minimum 3 hours|
 ## 1.3 Indetifying the clients objectives
-|SI.no|objectives|
+|SI.No|objectives|
 |-----|----------|
 |1|machine should be a portable|
 |2|should the machine be user frindly|
 |3|do you require safty features to beinclude in your machine|
+
 Problem depinition version1.1:-
 design a garddening machine,
-which is able to cut the grass in equal sizes, 
-and different designs, it should be a portable and user friendly machine
+  which is able to cut the grass in equal sizes, 
+  and different designs, it should be a portable and user friendly machine
 ##1.4 Identify constraints
 |SI.no|constraints|
 |-----|-----------|
