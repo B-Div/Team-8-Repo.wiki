@@ -31,7 +31,7 @@ Need of a Gardening Machine
 ### Problem definition version1.1:-
 design a garddening machine,
   which is able to cut the grass in equal sizes, 
-  and different designs, it should be a portable and user friendly machine                                                  ##1.4 
+  and different designs, it should be a portable and user friendly machine                                                  
 
 ## 1.4 Identify constraints
 |SI.no|constraints|
