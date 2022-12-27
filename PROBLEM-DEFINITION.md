@@ -28,12 +28,12 @@ Need of a Gardening Machine
 |2|should the machine be user frindly|
 |3|do you require safty features to beinclude in your machine|
 
-Problem definition version1.1:-
+### Problem definition version1.1:-
 design a garddening machine,
   which is able to cut the grass in equal sizes, 
-  and different designs, it should be a portable and user friendly machine
-  
- ##1.4 Identify constraints
+  and different designs, it should be a portable and user friendly machine                                                  ##1.4 
+
+## 1.4 Identify constraints
 |SI.no|constraints|
 |-----|-----------|
 |1|weight of the machine is less than 5kg|
@@ -41,11 +41,11 @@ design a garddening machine,
 |3|cost of the machine should be within Rs-4000|
 |4|used fiber material to made the machine|
 
-Problem definition version 1.2:-
+### Problem definition version 1.2:-
 design a gardening machine,
 which is able to cut the grass in equal sizes and different type of designs,
 it should be a portable and cost within Rs-4000,user frindly machine
-##1.5 Establish Functions
+## 1.5 Establish Functions
 |SI.No|function|
 |-----|--------|
 |1|collect the plant waste|
