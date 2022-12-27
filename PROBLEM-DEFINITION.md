@@ -54,4 +54,4 @@ Which is able to cut the grass in equal sizes and different type of designs and 
 |5|Spraying the fertilizers with limit|
 
 ### Problem definition version 1.3:-
-Design a gardening machine which can cut grass in equal size and different types of designs and it is portable and it cost within 4000Rs and it is user friendly . Machine must not exceed the volume of 5 cube feet , should work for  3 hours continuously . Machine should cut grass in same size and we can august level of cutter and can cut in in different type of designs.
+Design a gardening machine which can cut grass in equal size and different types of designs and it is portable and it cost within 4000Rs and it is user friendly . Machine must not exceed the volume of 5 cube feet , should work for  3 hours continuously . Machine should cut grass in same size and we can august level of cutter and it should cut in different type of designs.
