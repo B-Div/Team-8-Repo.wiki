@@ -21,4 +21,9 @@ Need of a Gardening Machine
 |2|cost|machine should be built with minimum budget|
 |3|material to be used|materials used should be light weight|
 |4|battery usage|it should be work minimum 3 hours|
-|
+## 1.3 Indetifying the clients objectives
+|SI.no|objectives|
+|-----|----------|
+|1|machine should be a portable|
+|2|should the machine be user frindly|
+|3|do you require safty features to beinclude in your machine|
