@@ -1,6 +1,15 @@
 ## Welcome to TEAM 8
 
 # GROUP INTRODUCTION
+
+|Mentor Name                       |Photo|
+|----------------------------------|-----|
+|Tushar Birje|![0fa8999e-64a4-4b46-8d23-737b720d7bba](https://user-images.githubusercontent.com/120178543/209833077-bb444392-7468-4556-a48b-9b3fdcc1228a.jpg)|
+
+
+
+
+
 |sl.no|Name|Address|Hobbies|Photo|
 |-----|----|-------|-------|-----|
 |1.|Aditya Patavardhan|Chikodi|Collecting information about automobiles|<img src="https://user-images.githubusercontent.com/120178392/207318941-65780768-5956-46d4-a3a4-ed178ec0a31f.png?w=2000" height="100" width="100"/>
