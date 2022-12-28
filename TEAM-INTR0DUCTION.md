@@ -4,7 +4,7 @@
 
 |Mentor Name                       |Photo|
 |----------------------------------|-----|
-|Tushar Birje|![0fa8999e-64a4-4b46-8d23-737b720d7bba](https://user-images.githubusercontent.com/120178543/209833077-bb444392-7468-4556-a48b-9b3fdcc1228a.jpg)|
+|Tushar Birje|<img src="https://user-images.githubusercontent.com/120178543/209833077-bb444392-7468-4556-a48b-9b3fdcc1228a.jpg?w=4000" height="300" width="300"/>
 
 
 
